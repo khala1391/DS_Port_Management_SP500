@@ -1,0 +1,24 @@
+# Auto-detect text vs binary
+* text=auto
+
+# Python & web source — always LF
+*.py  text eol=lf
+*.md  text eol=lf
+*.txt text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.json text eol=lf
+*.toml text eol=lf
+
+# Jupyter notebooks — text, LF, diff with nbdiff if available
+*.ipynb text eol=lf
+
+# Data files — Git LFS (large binary / tabular)
+*.csv     filter=lfs diff=lfs merge=lfs -text
+*.parquet filter=lfs diff=lfs merge=lfs -text
+*.h5      filter=lfs diff=lfs merge=lfs -text
+*.hdf5    filter=lfs diff=lfs merge=lfs -text
+*.pkl     filter=lfs diff=lfs merge=lfs -text
+
+# PDFs — binary
+*.pdf binary

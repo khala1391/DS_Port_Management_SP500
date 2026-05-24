@@ -1,0 +1,40 @@
+# ── Environment ──────────────────────────────────────────────────────────────
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ── OS / IDE ──────────────────────────────────────────────────────────────────
+.DS_Store
+desktop.ini
+Thumbs.db
+.vscode/
+.idea/
+
+# ── Claude Code ───────────────────────────────────────────────────────────────
+.claude/
+
+# ── Runtime-generated folders (notebook outputs) ─────────────────────────────
+data/
+output_csv/
+result_vol/
+result_vol_portopt/
+plot_vol_portopt/
+archive/
+temp/
+image/
+
+# ── Large / binary data files ─────────────────────────────────────────────────
+*.csv
+*.parquet
+*.feather
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+
+# ── Docs & notes (except README) ─────────────────────────────────────────────
+*.md
+!/README.md
